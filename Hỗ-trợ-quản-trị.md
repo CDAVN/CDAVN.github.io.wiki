@@ -1,4 +1,4 @@
-# Tạo Bài Viêt
+# Tạo Bài Viết
 ## Đăng bài viết chào mừng
 `Hãy cùng chào đón những thành viên mới của hội Quản trị và Bảo mật Hệ thống chuyên nghiệp chúng ta. Hy vọng rằng - với sự cộng tác của tất cả thành viên - Cộng đồng ngày sẽ càng trờ thành một sân chơi công bằng, bình đẳng và giúp đỡ nhau để cùng phát triển hơn nữa. For the Future!`
 * Sau khi có 10 người mới tham gia nhóm
